@@ -25,20 +25,7 @@ Bienes HU es el canal formal para ese aviso:
 4. **Formaliza** Gestión de Bienes: lo carga en Diaguita y cierra el trámite cuando
    se firma la ficha de inventario.
 
-**Informar un traslado**
-
-![Formulario para informar el traslado de un bien](docs/capturas/envio.png)
-
-**La bandeja de quien recibe**
-
-![Bandeja de recepción con un ticket para acusar recibo](docs/capturas/bandeja.png)
-
-**El tablero de Gestión de Bienes**
-
-![Tablero patrimonial con los movimientos de todo el hospital](docs/capturas/tablero.png)
-
-Las capturas son de la demo: los nombres y los bienes son de prueba. Lo
-desarrolló un equipo de cinco personas: [Equipo de desarrollo](#equipo-de-desarrollo).
+Lo desarrolló un equipo de cinco personas: [Equipo de desarrollo](#equipo-de-desarrollo).
 
 ---
 
