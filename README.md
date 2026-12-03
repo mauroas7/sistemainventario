@@ -8,6 +8,40 @@ Laravel 12 · PHP 8.2 · React 18 + Inertia 2 · Vite 7 + Tailwind 3.
 
 ---
 
+## De qué se trata
+
+Cada vez que un bien del hospital cambia de lugar (una computadora, un monitor,
+una silla) Patrimonio tiene que enterarse. Hasta ahora el aviso llegaba por
+WhatsApp, por mail o no llegaba, y el inventario de fin de año lo descubría tarde:
+los bienes no estaban donde decía el registro y nadie respondía por ellos.
+
+Bienes HU es el canal formal para ese aviso:
+
+1. **Informa** quien entrega el bien: lo elige de la lista de su área, con el
+   destino, quién lo recibe y el motivo.
+2. **Avisa** el sistema, por mail, a Gestión de Bienes, a quien informó y a quien
+   lo tenía a cargo.
+3. **Acusa recibo** quien lo recibe, y queda la constancia.
+4. **Formaliza** Gestión de Bienes: lo carga en Diaguita y cierra el trámite cuando
+   se firma la ficha de inventario.
+
+**Informar un traslado**
+
+![Formulario para informar el traslado de un bien](docs/capturas/envio.png)
+
+**La bandeja de quien recibe**
+
+![Bandeja de recepción con un ticket para acusar recibo](docs/capturas/bandeja.png)
+
+**El tablero de Gestión de Bienes**
+
+![Tablero patrimonial con los movimientos de todo el hospital](docs/capturas/tablero.png)
+
+Las capturas son de la demo: los nombres y los bienes son de prueba. Lo
+desarrolló un equipo de cinco personas: [Equipo de desarrollo](#equipo-de-desarrollo).
+
+---
+
 ## Qué tiene
 
 - **Mis bienes**: coordinadores y usuarios consultan los bienes de su área, con
@@ -201,8 +235,8 @@ documentación técnica está en `docs/`:
 
 Este proyecto fue desarrollado por:
 
-- **[Gianfranco Godoy]** - [LinkedIn](https://www.linkedin.com/in/gianfranco-godoy-3b9808237/)
-- **[Mauro Astudillo]** - [LinkedIn](https://www.linkedin.com/in/mauroastudillo/)
-- **[Franco Josue Osorio Scheggia]** - [LinkedIn](https://www.linkedin.com/in/franco-josu%C3%A9-osorio-scheggia/)
-- **[Felipe Lemir Mercado]** — [LinkedIn](https://www.linkedin.com/in/felipe-lemir/)
-- **[Jerónimo Asenjo]** — [LinkedIn](https://www.linkedin.com/in/jeronimo-asenjo-031778219/)
+- **Gianfranco Godoy** — [LinkedIn](https://www.linkedin.com/in/gianfranco-godoy-3b9808237/)
+- **Mauro Astudillo** — [LinkedIn](https://www.linkedin.com/in/mauroastudillo/)
+- **Franco Josue Osorio Scheggia** — [LinkedIn](https://www.linkedin.com/in/franco-josu%C3%A9-osorio-scheggia/)
+- **Felipe Lemir Mercado** — [LinkedIn](https://www.linkedin.com/in/felipe-lemir/)
+- **Jerónimo Asenjo** — [LinkedIn](https://www.linkedin.com/in/jeronimo-asenjo-031778219/)
